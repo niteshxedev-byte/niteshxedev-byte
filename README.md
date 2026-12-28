@@ -21,19 +21,10 @@
 
 ![Languages & Frameworks I use](https://skillicons.dev/icons?i=js,ts,react,nodejs,express,mongodb,postgres,rust,cpp,linux,docker,cloudflare,git,github,vscode)
 
-#### 公開プロジェクト Public projects shared
-
-> Full list open sourced in https://github.com/niteshxedev-byte?tab=repositories
-
-| Build & Ship | Self-Hosted Linux | Quiet Interfaces |
-| --- | --- | --- |
-| ![](https://raw.githubusercontent.com/niteshxedev-byte/niteshxedev-byte/main/banner/banner1.png) | ![](https://raw.githubusercontent.com/niteshxedev-byte/niteshxedev-byte/main/banner/banner2.png) | ![](https://raw.githubusercontent.com/niteshxedev-byte/niteshxedev-byte/main/banner/banner3.png) |
-
 #### 注目のプロジェクト Highlights
 
 | Projects | Stars | Forks |
 | :--- | :--- | :--- |
-| [portfoilio_FORNTEND_UI](https://github.com/niteshxedev-byte/portfoilio_FORNTEND_UI): Personal portfolio frontend built with React, Vite, GSAP, and anime-inspired atmospheric visuals. | ![Stars](https://img.shields.io/github/stars/niteshxedev-byte/portfoilio_FORNTEND_UI?style=flat-square&labelColor=343b41) | ![Forks](https://img.shields.io/github/forks/niteshxedev-byte/portfoilio_FORNTEND_UI?style=flat-square&labelColor=343b41) |
 | [omen-space](https://github.com/niteshxedev-byte/omen-space): Lightweight Linux command center for HP OMEN & VICTUS laptops. | ![Stars](https://img.shields.io/github/stars/niteshxedev-byte/omen-space?style=flat-square&labelColor=343b41) | ![Forks](https://img.shields.io/github/forks/niteshxedev-byte/omen-space?style=flat-square&labelColor=343b41) |
 | [ytm-rs](https://github.com/niteshxedev-byte/ytm-rs): Fast, native YouTube Music desktop app in Rust — synced lyrics and themes, no Electron. | ![Stars](https://img.shields.io/github/stars/niteshxedev-byte/ytm-rs?style=flat-square&labelColor=343b41) | ![Forks](https://img.shields.io/github/forks/niteshxedev-byte/ytm-rs?style=flat-square&labelColor=343b41) |
 | [DSA_CPP](https://github.com/niteshxedev-byte/DSA_CPP): Practical DSA learning guide and C++ code for developers coming from non-CS backgrounds. | ![Stars](https://img.shields.io/github/stars/niteshxedev-byte/DSA_CPP?style=flat-square&labelColor=343b41) | ![Forks](https://img.shields.io/github/forks/niteshxedev-byte/DSA_CPP?style=flat-square&labelColor=343b41) |
