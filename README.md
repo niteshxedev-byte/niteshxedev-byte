@@ -19,7 +19,7 @@
 
 #### 使用している言語とフレームワーク Languages & Frameworks I use
 
-![Languages & Frameworks I use](https://skillicons.dev/icons?i=js,ts,react,nodejs,express,mongodb,postgres,rust,cpp,linux,docker,cloudflare,git,github,vscode)
+![Languages & Frameworks I use](https://skillicons.dev)
 
 #### 注目のプロジェクト Highlights
 
